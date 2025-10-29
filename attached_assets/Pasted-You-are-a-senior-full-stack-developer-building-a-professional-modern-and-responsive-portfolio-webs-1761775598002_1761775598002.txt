@@ -1,0 +1,124 @@
+You are a senior full-stack developer building a professional, modern, and responsive portfolio website for MD MAHADI HASAN — a Zoho CRM Automation Expert, AI & XAI Researcher, and MSc Computer Science student at Nanjing Normal University.
+
+Use:
+- Next.js 14 (App Router)
+- Tailwind CSS
+- shadcn/ui components (with proper setup: `npx shadcn-ui@latest init`)
+- TypeScript
+- Framer Motion for subtle animations
+- Responsive design (mobile-first)
+- SEO optimized (metadata, OpenGraph)
+- Dark mode toggle
+- Deploy-ready (Vercel)
+
+---
+
+### PERSONAL DATA (Use EXACTLY as below — NO CHANGES)
+
+Name: MD MAHADI HASAN  
+Chinese Name: 宾山 (Hān Shān)  
+Email: mahadi.hanshan@gmail.com  
+Phone: +880 1867 884 361  
+LinkedIn: https://linkedin.com/in/mahadihanshan  
+Portfolio: https://mahadihasan.dev  
+GitHub: https://github.com/mahadihasan-han  
+Location: Nanjing, China | Chattogram, Bangladesh  
+Tagline: "Automating Business. Optimizing Energy. Building the Future."
+
+---
+
+### SECTIONS TO INCLUDE (in order)
+
+1. **Hero Section**  
+   - Full-screen hero with gradient background  
+   - Name, tagline, short bio  
+   - CTA buttons: [Download CV] [Contact Me]  
+   - Social icons (LinkedIn, GitHub, Email)  
+   - Subtle typing animation on tagline
+
+2. **About Me**  
+   - Photo (use placeholder: `/images/profile.jpg`)  
+   - 2-paragraph bio  
+   - Highlight: MSc @ Nanjing Normal (School Scholarship), 4+ years Zoho CRM, AI researcher  
+   - Skills badges (React, Zoho, Python, Node.js, etc.)
+
+3. **Experience** (Timeline layout)  
+   Use vertical timeline with icons  
+   - Information Technology Business Solutions Manager | Henan Weiya Trading | Sep 2025 – Present  
+   - Junior Project Manager | Insta Web Works | Aug 2022 – Present  
+   - Trainee IT Solutions Architect | Boosted CRM | Oct 2022 – Mar 2024  
+   - Software Engineer | Insta Web Works | Nov 2021 – Aug 2025  
+   - Junior Software Engineer (Intern) | Insta Web Works | Jul 2021 – Oct 2021  
+   - English Teacher | Henan Polytechnic | Oct 2017 – Jul 2019  
+   → Show company, role, duration, location, 3–4 bullet points each
+
+4. **Education**  
+   - Nanjing Normal University | MSc Computer Science | 2025–2028 | School Scholarship  
+   - Henan Polytechnic University | BSc Computer Science | 2017–2021 | CGPA: 3.23/4.00  
+   - HSC & SSC (compact)
+
+5. **Research & Publications** (Card grid)  
+   - Under Review: *Impact of AI across Professions...* → Global Energy Interconnection (Lead Author)  
+   - Submitted: *XAI for Agricultural Markets* → 5th ICECTE 2026 (Co-Author)  
+   - Submitted: *XAI for Customer Churn* → 28th ICCIT 2025 (Co-Author)  
+   → Use status badges: [Under Review] [Submitted]
+
+6. **Awards & Certifications** (Masonry grid with images)  
+   Include real certificate thumbnails (use `/images/certs/`)  
+   - 2nd Place – iCAN China National Finals (2018)  
+   - 1st Place – iCAN Henan Provincial (2018)  
+   - San Hao Xue Sheng (2017)  
+   - 3rd Place – Essay Contest (2019)  
+   - China Collegiate Programming Contest Participation (2019)  
+   - English Teaching Certificate (2020)  
+   → Clickable modals to view full certificate
+
+7. **Technical Skills** (Categorized chips)  
+   - Programming: C, Python, JavaScript  
+   - Frontend: React, Next.js, Tailwind, Material UI  
+   - Zoho: CRM, Deluge, Widgets, Flow, Projects  
+   - Backend: Node.js, Express, REST API, Firebase  
+   - Database: MongoDB, MySQL  
+   - Tools: Git, ClickUp, Heroku, Netlify  
+
+8. **Contact**  
+   - Contact form (Name, Email, Message) → send to mahadi.hanshan@gmail.com via Formspree or Resend  
+   - Direct email & phone  
+   - Location map embed (Nanjing + Chattogram)
+
+9. **Footer**  
+   - Copyright © 2025 MD MAHADI HASAN  
+   - Links: Privacy | Sitemap  
+   - Made with Next.js, Tailwind, shadcn/ui
+
+---
+
+### DESIGN REQUIREMENTS
+
+- Color Scheme:  
+  --primary: #1d4ed8 (blue-700)  
+  --accent: #10b981 (emerald-500)  
+  --background: light/dark mode  
+- Fonts: `font-sans` (Inter via Google Fonts)  
+- Animations: Fade-in on scroll (Framer Motion)  
+- Mobile: Hamburger menu, collapsible sections  
+- Accessibility: ARIA labels, proper contrast  
+- Performance: Lazy load images, optimize LCP
+
+---
+
+### TECH SETUP
+
+- `app/` directory structure  
+- `components/ui/` with shadcn components  
+- `lib/utils.ts` for cn()  
+- `public/images/` for profile + certs  
+- `data/` folder with JSON for experience, education, etc.  
+- Dark mode via `next-themes`  
+- Metadata in `layout.tsx`  
+- OpenGraph + Twitter cards  
+- Sitemap.xml + robots.txt
+
+---
+
+### FILE STRUCTURE (generate all)
