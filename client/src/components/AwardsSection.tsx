@@ -45,13 +45,6 @@ const awards = [
     issuer: "CCPC",
     description: "Participated in the China Collegiate Programming Contest, demonstrating algorithmic problem-solving skills",
     icon: Trophy
-  },
-  {
-    title: "English Teaching Certificate",
-    year: "2020",
-    issuer: "Ministry of Education, China",
-    description: "Certified to teach English language in educational institutions in China",
-    icon: AwardIcon
   }
 ];
 

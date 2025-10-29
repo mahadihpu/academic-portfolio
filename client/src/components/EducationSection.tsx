@@ -19,22 +19,6 @@ const education = [
     location: "Henan, China",
     details: "CGPA: 3.23/4.00",
     highlight: false
-  },
-  {
-    degree: "Higher Secondary Certificate (HSC)",
-    institution: "Chattogram College",
-    period: "2015 – 2017",
-    location: "Chattogram, Bangladesh",
-    details: "Science Group",
-    highlight: false
-  },
-  {
-    degree: "Secondary School Certificate (SSC)",
-    institution: "Govt. Muslim High School",
-    period: "2013 – 2015",
-    location: "Chattogram, Bangladesh",
-    details: "Science Group",
-    highlight: false
   }
 ];
 

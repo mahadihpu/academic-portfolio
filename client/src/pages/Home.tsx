@@ -7,6 +7,7 @@ import ResearchSection from "@/components/ResearchSection";
 import ProjectsSection from "@/components/ProjectsSection";
 import AwardsSection from "@/components/AwardsSection";
 import SkillsSection from "@/components/SkillsSection";
+import BlogSection from "@/components/BlogSection";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 
@@ -22,6 +23,7 @@ export default function Home() {
       <ProjectsSection />
       <AwardsSection />
       <SkillsSection />
+      <BlogSection />
       <ContactSection />
       <Footer />
     </div>
