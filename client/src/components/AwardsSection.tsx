@@ -9,6 +9,14 @@ import {
   DialogTitle,
   DialogTrigger,
 } from "@/components/ui/dialog";
+import icanChinaCert from "@assets/cert_ican_china_finals.jpg";
+import icanProvincialCert from "@assets/cert_ican_provincial.jpg";
+import sanHaoCert from "@assets/cert_san_hao_xuesheng.jpg";
+import essayCert from "@assets/cert_essay_competition.jpg";
+import universityCert from "@assets/cert_university_acknowledgement.jpg";
+import hultPrizeCert from "@assets/cert_hult_prize.png";
+import musicCert from "@assets/cert_music_competition.jpg";
+import ambassadorCert from "@assets/cert_shabash_fakibaj.jpg";
 
 const awards = [
   {
@@ -16,35 +24,64 @@ const awards = [
     year: "2018",
     issuer: "iCAN International Innovation Alliance",
     description: "Secured 2nd place in the national finals of China's prestigious innovation competition",
-    icon: Trophy
+    icon: Trophy,
+    certificate: icanChinaCert
   },
   {
     title: "1st Place – iCAN Henan Provincial",
     year: "2018",
     issuer: "iCAN Henan Provincial Competition",
     description: "Won 1st place in the Henan Provincial round of iCAN innovation competition",
-    icon: Medal
+    icon: Medal,
+    certificate: icanProvincialCert
   },
   {
     title: "San Hao Xue Sheng (三好学生)",
     year: "2017",
     issuer: "Henan Polytechnic University",
     description: "Recognized as an excellent student for outstanding academic and moral performance",
-    icon: AwardIcon
+    icon: AwardIcon,
+    certificate: sanHaoCert
   },
   {
     title: "3rd Place – English Essay Contest",
     year: "2019",
     issuer: "Henan Polytechnic University",
     description: "Awarded 3rd place in the university-wide English essay writing competition",
-    icon: AwardIcon
+    icon: AwardIcon,
+    certificate: essayCert
   },
   {
     title: "China Collegiate Programming Contest",
     year: "2019",
     issuer: "CCPC",
     description: "Participated in the China Collegiate Programming Contest, demonstrating algorithmic problem-solving skills",
-    icon: Trophy
+    icon: Trophy,
+    certificate: universityCert
+  },
+  {
+    title: "Hult Prize – Organizing Committee Member",
+    year: "2020",
+    issuer: "Hult Prize at Henan Polytechnic University",
+    description: "Served as organizing committee member for the Hult Prize competition at university level",
+    icon: AwardIcon,
+    certificate: hultPrizeCert
+  },
+  {
+    title: "2nd Place – Music Competition",
+    year: "2018",
+    issuer: "Henan Polytechnic University",
+    description: "Awarded 2nd place in the university-wide international student music competition",
+    icon: Medal,
+    certificate: musicCert
+  },
+  {
+    title: "Campus Ambassador Certificate",
+    year: "2020-2021",
+    issuer: "Shabash Fakibaj LLC",
+    description: "Recognized for exceptional contributions as Campus Ambassador from September 2020 to January 2021",
+    icon: AwardIcon,
+    certificate: ambassadorCert
   }
 ];
 
@@ -95,7 +132,7 @@ export default function AwardsSection() {
                         </p>
                       </Card>
                     </DialogTrigger>
-                    <DialogContent data-testid={`dialog-award-${index}`}>
+                    <DialogContent className="max-w-4xl max-h-[90vh] overflow-y-auto" data-testid={`dialog-award-${index}`}>
                       <DialogHeader>
                         <DialogTitle className="flex items-center gap-3">
                           <Icon className="h-6 w-6 text-primary" />
@@ -103,6 +140,15 @@ export default function AwardsSection() {
                         </DialogTitle>
                       </DialogHeader>
                       <div className="space-y-4">
+                        {award.certificate && (
+                          <div className="rounded-lg overflow-hidden border border-border">
+                            <img 
+                              src={award.certificate} 
+                              alt={`${award.title} certificate`}
+                              className="w-full h-auto"
+                            />
+                          </div>
+                        )}
                         <div>
                           <p className="text-sm font-medium text-muted-foreground mb-1">Issued by</p>
                           <p className="font-medium">{award.issuer}</p>

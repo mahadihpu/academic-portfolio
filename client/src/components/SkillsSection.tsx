@@ -1,7 +1,7 @@
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 import { motion } from "framer-motion";
-import { Code2, Layout, Database, Wrench, Zap } from "lucide-react";
+import { Code2, Layout, Database, Wrench, Zap, Sparkles } from "lucide-react";
 
 const skillCategories = [
   {
@@ -13,6 +13,11 @@ const skillCategories = [
     category: "Frontend Development",
     icon: Layout,
     skills: ["React", "Next.js", "TailwindCSS", "Material UI", "HTML/CSS", "Responsive Design"]
+  },
+  {
+    category: "AI-Driven Tooling",
+    icon: Sparkles,
+    skills: ["Cursor", "Trae", "Replit", "n8n", "Loveable"]
   },
   {
     category: "Zoho Platform",
