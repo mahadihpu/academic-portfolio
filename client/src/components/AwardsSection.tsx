@@ -97,76 +97,39 @@ export default function AwardsSection() {
         >
           <h2 className="text-4xl sm:text-5xl font-bold text-center mb-16">Awards & Certifications</h2>
           
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
-            {awards.map((award, index) => {
-              const Icon = award.icon;
-              return (
-                <motion.div
-                  key={index}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.5, delay: index * 0.1 }}
-                >
-                  <Dialog>
-                    <DialogTrigger asChild>
-                      <Card 
-                        className="p-6 cursor-pointer hover-elevate h-full flex flex-col"
-                        data-testid={`card-award-${index}`}
-                      >
-                        <div className="flex items-start gap-4 mb-4">
-                          <div className="p-3 rounded-xl bg-primary/10">
-                            <Icon className="h-6 w-6 text-primary" />
-                          </div>
-                          <Badge variant="outline" className="text-xs">
-                            {award.year}
-                          </Badge>
-                        </div>
-                        
-                        <h3 className="text-lg font-semibold mb-2" data-testid={`text-award-title-${index}`}>
-                          {award.title}
-                        </h3>
-                        
-                        <p className="text-sm text-muted-foreground">
-                          {award.issuer}
-                        </p>
-                      </Card>
-                    </DialogTrigger>
-                    <DialogContent className="max-w-4xl max-h-[90vh] overflow-y-auto" data-testid={`dialog-award-${index}`}>
-                      <DialogHeader>
-                        <DialogTitle className="flex items-center gap-3">
-                          <Icon className="h-6 w-6 text-primary" />
-                          {award.title}
-                        </DialogTitle>
-                      </DialogHeader>
-                      <div className="space-y-4">
-                        {award.certificate && (
-                          <div className="rounded-lg overflow-hidden border border-border">
-                            <img 
-                              src={award.certificate} 
-                              alt={`${award.title} certificate`}
-                              className="w-full h-auto"
-                            />
-                          </div>
-                        )}
-                        <div>
-                          <p className="text-sm font-medium text-muted-foreground mb-1">Issued by</p>
-                          <p className="font-medium">{award.issuer}</p>
-                        </div>
-                        <div>
-                          <p className="text-sm font-medium text-muted-foreground mb-1">Year</p>
-                          <p className="font-medium">{award.year}</p>
-                        </div>
-                        <div>
-                          <p className="text-sm font-medium text-muted-foreground mb-1">Description</p>
-                          <p className="text-sm leading-relaxed">{award.description}</p>
-                        </div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+            {awards.map((award, index) => (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+              >
+                <div className="group cursor-pointer" data-testid={`card-award-${index}`}>
+                  {award.certificate && (
+                    <div className="relative rounded-lg overflow-hidden border border-border mb-4 hover-elevate">
+                      <img 
+                        src={award.certificate} 
+                        alt={`${award.title} certificate`}
+                        className="w-full h-auto aspect-[4/3] object-cover"
+                      />
+                      <div className="absolute top-3 right-3">
+                        <Badge variant="secondary" className="bg-background/80 backdrop-blur-sm">
+                          {award.year}
+                        </Badge>
                       </div>
-                    </DialogContent>
-                  </Dialog>
-                </motion.div>
-              );
-            })}
+                    </div>
+                  )}
+                  <h3 className="text-lg font-semibold mb-2 line-clamp-2" data-testid={`text-award-title-${index}`}>
+                    {award.title}
+                  </h3>
+                  <p className="text-sm text-muted-foreground">
+                    {award.issuer}
+                  </p>
+                </div>
+              </motion.div>
+            ))}
           </div>
         </motion.div>
       </div>
